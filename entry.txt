@@ -1,0 +1,19 @@
+COLD EMAIL — replace every [bracket]
+Formula: trigger → cost → proof → tiny ask.
+SUBJECT — pick one
+1. [Company]: still [manual task]?
+2. [Outcome] for [Company], without [hassle]
+3. [First name], who owns [pain]?
+4. Saw [trigger] at [Company]
+
+EMAIL
+Hi [First name],
+Saw [specific trigger: launch/hire/post/change] at [Company]. That often leaves [team] [costly consequence: e.g. chasing reports by hand] — happening there too?
+[Product] helps [similar teams] [measurable outcome] by [how it works, in plain words], without [common hassle]. [Proof if true: customer + result; otherwise delete this sentence.]
+Worth a look? Reply “send it” and I’ll send a 2-minute example made for [Company] by tomorrow — no call or deck.
+Thanks,
+[Your name]
+[Role], [Your company]
+
+FOLLOW-UP (3 business days later; same subject)
+Hi [First name] — one useful detail: [new proof, tip, or result]. Want the example? Reply 1 = send it, 2 = later, 3 = not relevant; I’ll do that and stop there.
